@@ -55,7 +55,7 @@ Order: F1 → F2 → (F3 ∥ F4) → (F5 ∥ F6)
 - [x] **F5 Server core + mock data** ∥ — owns: `server/src/core/**`, `server/src/data/mock/**`, `server/src/index.ts`, `server/src/modules/*/routes.ts` (stubs only).
   Express app, session, `requireAuth`, `requireRole`, forced-password-change gate, Zod validate middleware, error mapper → `STACK.md` error shape. In-memory tables for all 23 AK_ tables + FK-consistent seed (≥2 ships, one with trips (locked) and one without; 3 trips incl. back-to-back on one ship; groups with kids <5, teens, 21+; seeded admin + one user per staff level + passenger accounts). Every S-module route registered and returning `501`.
   ✔ All F4 endpoints respond (`501` or real); role gate returns `403` for wrong role in a table-driven test.
-- [ ] **F6 Client shell + UI kit** ∥ — owns: `client/src/app/**`, `client/src/ui/**`, `client/src/lib/**`, `client/src/features/*/index.tsx` (stubs only).
+- [x] **F6 Client shell + UI kit** ∥ — owns: `client/src/app/**`, `client/src/ui/**`, `client/src/lib/**`, `client/src/features/*/index.tsx` (stubs only).
   Router with role-guarded routes for every screen in DESIGN.md (placeholder pages); staff layout (sidebar, trip switcher, Ctrl+K shell), portal layout (separate brand); API client + TanStack Query setup + error→inline-message mapping; UI wrappers: `DataTable`, `SidePanel`, `FormField`, `Money`, `DateTime`, `RuleNotice` (hard/soft), `StatusTag`, `EmptyState`, `PageHeader`. **Group workspace shell** with section slots (Members, Cabins, Occupancy, Packages, Entertainment, Payments, Statement) each rendering `features/groups/<section>/index.tsx`.
   ✔ Every route reachable per role; hidden for others; hallmark audit clean on shell.
 

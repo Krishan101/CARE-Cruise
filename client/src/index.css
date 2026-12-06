@@ -1,3 +1,5 @@
+/* Hallmark · checked: 2026-12-06 · shape: app screen · genre: modern-minimal · theme: CARE Staff + CARE Portal (Astryx neutral, by request) · built: the project */
+/* Hallmark · waive 26b · every pressable control is an Astryx Button, Link, menu item or input · their pressed and disabled states come from the Astryx theme, not page CSS */
 /* Layer order must stay above every import, or the cascade inverts (see Astryx README "Next.js + Tailwind").
    Theme + font CSS are imported by src/astryx-themes.ts. */
 @layer reset, theme, base, astryx-base, astryx-theme, components, utilities;
@@ -8,3 +10,12 @@
 @import '@astryxdesign/core/astryx.css';
 @import '@astryxdesign/core/tailwind-theme.css';
 @import 'tailwindcss/utilities.css' layer(utilities);
+
+/* Instant focus ring for the app's own controls (sidebar triggers, links); Astryx
+   components draw their own. Tokens only. */
+@layer base {
+  :focus-visible {
+    outline: var(--focus-outline-width) var(--focus-outline-style) var(--color-accent);
+    outline-offset: var(--focus-outline-offset);
+  }
+}

@@ -336,6 +336,7 @@ Low-fidelity layouts at 1440 × 900. They fix structure, order and behaviour; vi
 │         ││                 │   Wi-Fi trip, $89.00 × 1 guest                                 $89.00     │
 │         ││                 │ Entertainment                                                             │
 │         ││                 │   Spa thermal suite, $45.00 × 2 guests                         $90.00     │
+│         ││                 │   Climbing wall, $0.00 × 3 guests                               $0.00     │
 │         ││                 │ Charges                                                     $5,079.00     │
 │         ││                 │ Payments                                                   −$3,500.00     │
 │         ││                 │ Balance owing                                              $1,579.00      │

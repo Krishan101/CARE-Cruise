@@ -45,7 +45,7 @@ Order: F1 → F2 → (F3 ∥ F4) → (F5 ∥ F6)
 - [x] **F2 Schema types** — owns: `shared/src/schema/**`.
   One TS type per AK_ table, exact column names (UPPER_SNAKE), enums as string-literal unions, `T|F` flags typed as `'T'|'F'`. Mirrors `SCHEMA.md` 1:1.
   ✔ 23 tables covered; enum unions match CHECK constraints.
-- [ ] **F3 Rules & derived values** ∥ — owns: `shared/src/rules/**`.
+- [x] **F3 Rules & derived values** ∥ — owns: `shared/src/rules/**`.
   Pure functions + Vitest:
   `ageOn(dob, date)` · `tripSummary(segments)` → start/end port, start/end datetime, nights · `tripsOverlap(a, b)` (R3) · `cabinCapacityCheck(type, occupants, tripStart)` (R2) · `packageEligibility(pkg, dob, tripStart)` (R6) · `entertainmentEligibility(ent, dob, date)` · `locationPriceOrderOk(prices)` + `suggestLocationPrices(base)` (R8) · `groupStatement(...)` (§8 formula, line items + balance) · `defaultPassengerPassword(dob)` · `ruleMessage(ruleId, ctx)`.
   ✔ ≥1 pass + ≥1 violate test per rule; statement test reproduces handoff §8 formula by hand.

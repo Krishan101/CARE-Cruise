@@ -49,7 +49,7 @@ Order: F1 → F2 → (F3 ∥ F4) → (F5 ∥ F6)
   Pure functions + Vitest:
   `ageOn(dob, date)` · `tripSummary(segments)` → start/end port, start/end datetime, nights · `tripsOverlap(a, b)` (R3) · `cabinCapacityCheck(type, occupants, tripStart)` (R2) · `packageEligibility(pkg, dob, tripStart)` (R6) · `entertainmentEligibility(ent, dob, date)` · `locationPriceOrderOk(prices)` + `suggestLocationPrices(base)` (R8) · `groupStatement(...)` (§8 formula, line items + balance) · `defaultPassengerPassword(dob)` · `ruleMessage(ruleId, ctx)`.
   ✔ ≥1 pass + ≥1 violate test per rule; statement test reproduces handoff §8 formula by hand.
-- [ ] **F4 API contract** ∥ — owns: `shared/src/api/**`.
+- [x] **F4 API contract** ∥ — owns: `shared/src/api/**`.
   Zod request/response schemas + an endpoint table (`method`, `path`, `roles`, `request`, `response`) for every resource used by S1–S14. Shared error schema (`STACK.md`). Response read-models include derived fields (age, trip summary, balance).
   ✔ Every S-task endpoint present; roles column matches handoff §4 matrix.
 - [ ] **F5 Server core + mock data** ∥ — owns: `server/src/core/**`, `server/src/data/mock/**`, `server/src/index.ts`, `server/src/modules/*/routes.ts` (stubs only).

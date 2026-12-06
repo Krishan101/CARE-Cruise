@@ -42,7 +42,7 @@ Order: F1 → F2 → (F3 ∥ F4) → (F5 ∥ F6)
 - [x] **F1 Monorepo & tooling** — owns: root `package.json`, `tsconfig.base.json`, `shared/package.json`, `server/package.json`, `server/tsconfig.json`, root scripts.
   npm workspaces (`shared`, `server`, `client`); server → TypeScript + `tsx`; Vitest in shared + server; root `dev` (client+server), `typecheck`, `test`, `lint`.
   ✔ `npm run dev` serves client and `/api/health`; `npm run typecheck` green.
-- [ ] **F2 Schema types** — owns: `shared/src/schema/**`.
+- [x] **F2 Schema types** — owns: `shared/src/schema/**`.
   One TS type per AK_ table, exact column names (UPPER_SNAKE), enums as string-literal unions, `T|F` flags typed as `'T'|'F'`. Mirrors `SCHEMA.md` 1:1.
   ✔ 23 tables covered; enum unions match CHECK constraints.
 - [ ] **F3 Rules & derived values** ∥ — owns: `shared/src/rules/**`.

@@ -52,7 +52,7 @@ Order: F1 → F2 → (F3 ∥ F4) → (F5 ∥ F6)
 - [x] **F4 API contract** ∥ — owns: `shared/src/api/**`.
   Zod request/response schemas + an endpoint table (`method`, `path`, `roles`, `request`, `response`) for every resource used by S1–S14. Shared error schema (`STACK.md`). Response read-models include derived fields (age, trip summary, balance).
   ✔ Every S-task endpoint present; roles column matches handoff §4 matrix.
-- [ ] **F5 Server core + mock data** ∥ — owns: `server/src/core/**`, `server/src/data/mock/**`, `server/src/index.ts`, `server/src/modules/*/routes.ts` (stubs only).
+- [x] **F5 Server core + mock data** ∥ — owns: `server/src/core/**`, `server/src/data/mock/**`, `server/src/index.ts`, `server/src/modules/*/routes.ts` (stubs only).
   Express app, session, `requireAuth`, `requireRole`, forced-password-change gate, Zod validate middleware, error mapper → `STACK.md` error shape. In-memory tables for all 23 AK_ tables + FK-consistent seed (≥2 ships, one with trips (locked) and one without; 3 trips incl. back-to-back on one ship; groups with kids <5, teens, 21+; seeded admin + one user per staff level + passenger accounts). Every S-module route registered and returning `501`.
   ✔ All F4 endpoints respond (`501` or real); role gate returns `403` for wrong role in a table-driven test.
 - [ ] **F6 Client shell + UI kit** ∥ — owns: `client/src/app/**`, `client/src/ui/**`, `client/src/lib/**`, `client/src/features/*/index.tsx` (stubs only).
@@ -65,7 +65,7 @@ Each slice owns `server/src/modules/<m>/**` (except it *replaces* the stub `rout
 
 | ID | Slice | Server owns | Client owns | Rules | Roles |
 |---|---|---|---|---|---|
-| S1 | Login, session, forced reset, change password | `modules/auth` | `features/auth` | R10 | all |
+| S1 | Login page polish, forced reset, change password (login/logout/me API already built in F5) | `modules/auth` | `features/auth` | R10 | all |
 | S2 | Staff accounts (create, set level, activate/deactivate) | `modules/accounts` | `features/accounts` | R9, R10 | ADMIN |
 | S3 | Catalogs: ports, stateroom types, entertainment, packages | `modules/catalogs` | `features/catalogs` | — | ADMIN |
 | S4 | Ships + structure: cabins table w/ bulk add from default template, ent units, restaurants; lock banner | `modules/ships` | `features/fleet` | R5 | ADMIN |

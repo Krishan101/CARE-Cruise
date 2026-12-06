@@ -13,6 +13,8 @@ export const ERROR_CODES = [
   'NOT_FOUND',
   'CONFLICT',
   'STRUCTURE_LOCKED',
+  'NOT_IMPLEMENTED',
+  'INTERNAL',
 ] as const
 export type ErrorCode = (typeof ERROR_CODES)[number]
 
@@ -25,6 +27,8 @@ export const HTTP_STATUS_BY_CODE: Record<ErrorCode, number> = {
   NOT_FOUND: 404,
   CONFLICT: 409,
   STRUCTURE_LOCKED: 423,
+  NOT_IMPLEMENTED: 501,
+  INTERNAL: 500,
 }
 
 export const apiErrorSchema = z.object({

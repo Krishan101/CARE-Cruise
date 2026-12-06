@@ -13,7 +13,7 @@ export function DateTime({ value, mode = 'auto' }: { value: string | null | unde
 }
 
 /**
- * A date range, `12–19 Apr 2026`.
+ * A date range, `12 to 19 Apr 2026`.
  * Usage: `<DateRange start={trip.summary.startDateTime} end={trip.summary.endDateTime} />`
  */
 export function DateRange({ start, end }: { start: string | null | undefined; end: string | null | undefined }) {

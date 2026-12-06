@@ -222,7 +222,7 @@ Lucide, through the theme: 16px, 1.5 stroke, secondary colour, at a fixed width 
 **Money / DateTime**
 - Money is always USD with 2 decimals (`$1,240.00`); negative amounts use a minus sign (`−$50.00`), never brackets or red.
 - Dates are `12 Apr 2026` and datetimes `12 Apr 2026, 17:00`, in 24h ship time.
-- Date ranges are `12–19 Apr 2026`. Nights are `7 nights`. An empty value is `—`.
+- Date ranges are `12 to 19 Apr 2026` (`28 Apr to 3 May 2026` across months). Nights are `7 nights`. An empty value is `None` (`EMPTY_VALUE`).
 
 **People.** Names display as `First Last` and sort by last name. Age is shown wherever eligibility matters: `Mia Patel, 4`.
 
@@ -232,6 +232,7 @@ Lucide, through the theme: 16px, 1.5 stroke, secondary colour, at a fixed width 
 
 ### Copy
 - Plain, terse, sentence case. No exclamation marks, greetings, "Oops" or "Successfully…".
+- **No em dashes (—) or en dashes (–) anywhere in UI text** (hallmark Floor 19; user decision 2026-12-06). Use "to" for ranges, "None" for empty values, and a comma, colon or full stop instead of a dash in sentences. Plain hyphens in names are fine. The wireframes below were drawn before this rule: read any — or – in them as "None" or "to".
 - Buttons are verb plus noun: **Add member**, **Book cabin**, **Record payment**, **Create portal account**.
 - Errors say what happened and what to do, naming the real thing. For example: "Cabin 742 has 2 of 2 beds used. Assign Leo to another cabin or book a larger one."
 - Titles name the thing (`Patel family`, `Cabin pricing`), never "Welcome" or "Dashboard".

@@ -1,7 +1,7 @@
 import { formatDate } from '@care/shared/rules'
 
 /** DESIGN.md §Money / DateTime: an empty value is shown as an em dash. */
-export const EMPTY_VALUE = '—'
+export const EMPTY_VALUE = 'None'
 
 /** `12 Apr 2026, 17:00` from a ship-local `YYYY-MM-DDTHH:MM:SS`; `12 Apr 2026` from a date. */
 export function formatDateTime(value: string): string {

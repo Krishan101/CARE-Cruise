@@ -19,7 +19,7 @@ export interface DataColumn<T> {
   /** Money, counts, nights: right-aligned, tabular figures. */
   numeric?: boolean
   width?: ColumnWidth
-  /** Cell content; defaults to `row[key]`, or `—` when empty. */
+  /** Cell content; defaults to `row[key]`, or `None` when empty. */
   render?: (row: T) => ReactNode
 }
 

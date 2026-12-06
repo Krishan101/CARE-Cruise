@@ -20,7 +20,7 @@ describe('ruleMessage', () => {
         endDate: '2026-04-25T06:00:00',
         shipName: 'Aurora',
       }),
-    ).toBe('Overlaps Aegean Highlights (18–25 Apr 2026) on Aurora')
+    ).toBe('Overlaps Aegean Highlights (18 to 25 Apr 2026) on Aurora')
     expect(ruleMessage(RULES.R6_PACKAGE_AGE, { minAge: 21, age: 15 })).toBe('Needs 21+')
     expect(ruleMessage(RULES.R6_PACKAGE_AGE, { minAge: 5, age: 4 })).toBe('Under 5')
     expect(ruleMessage(RULES.ENT_MIN_AGE, { minAge: 18 })).toBe('Needs 18+')

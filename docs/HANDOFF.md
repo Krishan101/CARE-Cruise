@@ -88,7 +88,7 @@ export const handlers: Handlers = {
 - **Group page sections** render from `client/src/features/groups/<section>/index.tsx` and receive the section props defined in `client/src/app/workspace.ts`.
 - **Hard rules:** disable the action and show the reason underneath (`RuleNotice kind="hard"`). **Soft rules:** warning line, action still enabled. **Page-level states:** `RuleNotice kind="page"`.
 - **Astryx rules** in `client/AGENTS.md` are binding: no raw `div`, no inline style, tokens only. Run the CLI from `client/` as `npm run astryx -- <cmd>`.
-- **Design rules** in DESIGN.md §System are binding: sentence case, no "·"-joined meta, no gradients/emoji/card-in-card, copy plain with no exclamation marks.
+- **Design rules** in DESIGN.md §System are binding: no em or en dashes in UI text (ranges use "to", empty values show `None`), sentence case, no "·"-joined meta, no gradients/emoji/card-in-card, copy plain with no exclamation marks.
 
 ### Every slice is done when
 
@@ -103,7 +103,6 @@ export const handlers: Handlers = {
 | **B3** | MySQL connection details and a deployed database. | DB teammate | Q4 only |
 | **B4** | Passenger email and phone are required and unique even for small children. | DB teammate | S7, Add member |
 | A1–A5 | Working assumptions: default ship layout, invented seed data, passengers can edit contact details, entertainment min age enforced, default passenger password `YYYYMMDD`. | User / teammate | See PENDING.md |
-| Design | The empty-value dash "—" conflicts with a hallmark copy rule; kept per DESIGN.md for now. | User | All tables |
 
 ## 5. Known gaps (not bugs)
 

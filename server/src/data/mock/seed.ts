@@ -57,7 +57,7 @@ function hash(password: string): string {
 // --- Catalogs -------------------------------------------------------------------------
 
 const PORTS: Port[] = [
-  { PORT_ID: 1, PORT_NAME: 'Barcelona', STREET_ADDRESS: 'Moll Adossat, Terminal D', CITY: 'Barcelona', STATE: 'Catalonia', COUNTRY: 'Spain', POSTAL_CODE: '08039', NEAREST_AIRPORT_NAME: 'Barcelona–El Prat (BCN)', NUM_PARKING_SPOTS: 1200 },
+  { PORT_ID: 1, PORT_NAME: 'Barcelona', STREET_ADDRESS: 'Moll Adossat, Terminal D', CITY: 'Barcelona', STATE: 'Catalonia', COUNTRY: 'Spain', POSTAL_CODE: '08039', NEAREST_AIRPORT_NAME: 'Barcelona El Prat (BCN)', NUM_PARKING_SPOTS: 1200 },
   { PORT_ID: 2, PORT_NAME: 'Marseille', STREET_ADDRESS: 'Terminal Croisières, Chemin du Littoral', CITY: 'Marseille', STATE: "Provence-Alpes-Côte d'Azur", COUNTRY: 'France', POSTAL_CODE: '13016', NEAREST_AIRPORT_NAME: 'Marseille Provence (MRS)', NUM_PARKING_SPOTS: 650 },
   { PORT_ID: 3, PORT_NAME: 'Genoa', STREET_ADDRESS: 'Ponte dei Mille, Stazione Marittima', CITY: 'Genoa', STATE: 'Liguria', COUNTRY: 'Italy', POSTAL_CODE: '16126', NEAREST_AIRPORT_NAME: 'Genoa Cristoforo Colombo (GOA)', NUM_PARKING_SPOTS: 400 },
   { PORT_ID: 4, PORT_NAME: 'Naples', STREET_ADDRESS: 'Stazione Marittima, Molo Angioino', CITY: 'Naples', STATE: 'Campania', COUNTRY: 'Italy', POSTAL_CODE: '80133', NEAREST_AIRPORT_NAME: 'Naples Capodichino (NAP)', NUM_PARKING_SPOTS: 300 },

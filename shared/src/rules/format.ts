@@ -21,14 +21,14 @@ export function formatDate(value: string): string {
   return `${day} ${MONTHS[month - 1]} ${year}`
 }
 
-/** `12–19 Apr 2026`, `28 Apr – 3 May 2026`, `28 Dec 2026 – 4 Jan 2027`. */
+/** `12 to 19 Apr 2026`, `28 Apr to 3 May 2026`, `28 Dec 2026 to 4 Jan 2027`. */
 export function formatDateRange(start: string, end: string): string {
   const a = parseDate(start)
   const b = parseDate(end)
-  if (a.year !== b.year) return `${formatDate(start)} – ${formatDate(end)}`
-  if (a.month !== b.month) return `${a.day} ${MONTHS[a.month - 1]} – ${formatDate(end)}`
+  if (a.year !== b.year) return `${formatDate(start)} to ${formatDate(end)}`
+  if (a.month !== b.month) return `${a.day} ${MONTHS[a.month - 1]} to ${formatDate(end)}`
   if (a.day === b.day) return formatDate(start)
-  return `${a.day}–${formatDate(end)}`
+  return `${a.day} to ${formatDate(end)}`
 }
 
 /** `1 night`, `7 nights`. */

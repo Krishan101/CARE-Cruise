@@ -26,9 +26,9 @@ describe('cents', () => {
 describe('dates', () => {
   it('formats dates and ranges', () => {
     expect(formatDate('2026-04-12T17:00:00')).toBe('12 Apr 2026')
-    expect(formatDateRange('2026-04-18', '2026-04-25')).toBe('18–25 Apr 2026')
-    expect(formatDateRange('2026-04-28', '2026-05-03')).toBe('28 Apr – 3 May 2026')
-    expect(formatDateRange('2026-12-28', '2027-01-04')).toBe('28 Dec 2026 – 4 Jan 2027')
+    expect(formatDateRange('2026-04-18', '2026-04-25')).toBe('18 to 25 Apr 2026')
+    expect(formatDateRange('2026-04-28', '2026-05-03')).toBe('28 Apr to 3 May 2026')
+    expect(formatDateRange('2026-12-28', '2027-01-04')).toBe('28 Dec 2026 to 4 Jan 2027')
   })
   it('pluralises', () => {
     expect(plural(1, 'night')).toBe('1 night')

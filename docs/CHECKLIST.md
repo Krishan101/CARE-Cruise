@@ -39,7 +39,7 @@ Full log of open items and working assumptions: `PENDING.md` — check it every 
 
 Order: F1 → F2 → (F3 ∥ F4) → (F5 ∥ F6)
 
-- [ ] **F1 Monorepo & tooling** — owns: root `package.json`, `tsconfig.base.json`, `shared/package.json`, `server/package.json`, `server/tsconfig.json`, root scripts.
+- [x] **F1 Monorepo & tooling** — owns: root `package.json`, `tsconfig.base.json`, `shared/package.json`, `server/package.json`, `server/tsconfig.json`, root scripts.
   npm workspaces (`shared`, `server`, `client`); server → TypeScript + `tsx`; Vitest in shared + server; root `dev` (client+server), `typecheck`, `test`, `lint`.
   ✔ `npm run dev` serves client and `/api/health`; `npm run typecheck` green.
 - [ ] **F2 Schema types** — owns: `shared/src/schema/**`.

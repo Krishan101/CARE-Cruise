@@ -13,3 +13,4 @@ Status: **OPEN** (waiting) · **ASSUMED** (we're building on a stated assumption
 | A2 | **Sample data.** `AK_Project_Part1_data_mysql.sql` not available; mock seed is invented, FK-consistent and CHECK-valid. Names/IDs will differ from the real DB. | — | ASSUMED | Nothing (mock only) |
 | A3 | **Passenger self-edit of contact details** — handoff says "optionally". Planned: allowed; editing email also updates `AK_USER_ACCOUNT.USERNAME`. | User | ASSUMED | S13 |
 | A4 | **Entertainment `MIN_AGE`** isn't in the handoff's §7 rule list but exists in the schema. Planned: enforce when adding reservation guests. | User | ASSUMED | S11 |
+| A5 | **Default passenger password format.** Handoff only says "derived from date of birth". Planned: `YYYYMMDD` (e.g. 1985-03-14 → `19850314`), in one function (`defaultPassengerPassword`). | User / teammate | ASSUMED | S7, S1 |

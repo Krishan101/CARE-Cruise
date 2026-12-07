@@ -72,14 +72,6 @@ describe('auth', () => {
     expect(res.body.error).toMatchObject({ code: 'VALIDATION', field: 'username' })
   })
 
-  it('change-password is left to S1 (501)', async () => {
-    const { app } = setup()
-    const agent = request.agent(app)
-    await agent.post('/api/auth/login').send({ username: 'priya.patel@mail.com', password: '19840903' })
-    const res = await agent.post('/api/auth/change-password').send({ currentPassword: '19840903', newPassword: 'longer-pass-1' })
-    expect(res.status).toBe(501)
-  })
-
   it('DATA_SOURCE=mysql fails fast', () => {
     expect(() => createDb('mysql')).toThrow(/not implemented until Q4/)
   })

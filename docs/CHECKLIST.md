@@ -81,7 +81,7 @@ Each slice owns `server/src/modules/<m>/**` (except it *replaces* the stub `rout
 | S14 | Global search for Ctrl+K (passengers, groups, trips, cabins) | `modules/search` | `features/search` | — | all staff |
 
 **Per-slice acceptance (in addition to Done):**
-- [ ] S1 — inactive account can't log in; `MUST_CHANGE_PASSWORD='T'` blocks every route except change-password; hashes only.
+- [x] S1 — inactive account can't log in; `MUST_CHANGE_PASSWORD='T'` blocks every route except change-password; hashes only.
 - [ ] S2 — non-admin gets 403; created account has `ACCOUNT_TYPE='STAFF'` + matching subtype row in one transaction.
 - [ ] S3 — CHECK domains/ranges validated before save with field-level messages.
 - [ ] S4 — locked ship: all structure mutations return `STRUCTURE_LOCKED`; UI shows read-only table + reason. Bulk add rejects duplicate cabin numbers per ship.

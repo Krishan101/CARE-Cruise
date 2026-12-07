@@ -82,12 +82,12 @@ Each slice owns `server/src/modules/<m>/**` (except it *replaces* the stub `rout
 
 **Per-slice acceptance (in addition to Done):**
 - [x] S1 — inactive account can't log in; `MUST_CHANGE_PASSWORD='T'` blocks every route except change-password; hashes only.
-- [ ] S2 — non-admin gets 403; created account has `ACCOUNT_TYPE='STAFF'` + matching subtype row in one transaction.
-- [ ] S3 — CHECK domains/ranges validated before save with field-level messages.
-- [ ] S4 — locked ship: all structure mutations return `STRUCTURE_LOCKED`; UI shows read-only table + reason. Bulk add rejects duplicate cabin numbers per ship.
-- [ ] S5 — first segment no arrival, last no departure; overlapping trip on same ship blocked with the conflicting trip named; live start/end/nights preview.
+- [x] S2 — non-admin gets 403; created account has `ACCOUNT_TYPE='STAFF'` + matching subtype row in one transaction.
+- [x] S3 — CHECK domains/ranges validated before save with field-level messages.
+- [x] S4 — locked ship: all structure mutations return `STRUCTURE_LOCKED`; UI shows read-only table + reason. Bulk add rejects duplicate cabin numbers per ship.
+- [x] S5 — first segment no arrival, last no departure; overlapping trip on same ship blocked with the conflicting trip named; live start/end/nights preview.
 - [ ] S6 — only the trip's ship's cabins listable; suggested prices ascend by location; manual edit breaking order (within the same stateroom type on the trip) is blocked inline.
-- [ ] S7 — search by exact email or phone finds existing record; create with duplicate email/phone is blocked with link to existing; account username = email, password from DOB, `MUST_CHANGE_PASSWORD='T'`.
+- [x] S7 — search by exact email or phone finds existing record; create with duplicate email/phone is blocked with link to existing; account username = email, password from DOB, `MUST_CHANGE_PASSWORD='T'`.
 - [ ] S8 — adding a passenger already in another group on the same trip is blocked, naming that group; exactly one lead.
 - [ ] S9 — only priced, unbooked cabins of the trip offered; already-booked shows who has it; occupant must be a group member; 5+ count ≤ `NUM_BEDS` with "n/N beds" shown; under-5 shown as not using a bed.
 - [ ] S10 — under-5 and under-`MIN_AGE` (at trip start) guests disabled with reason; price shown as PER_NIGHT × nights or PER_TRIP.
@@ -95,6 +95,8 @@ Each slice owns `server/src/modules/<m>/**` (except it *replaces* the stub `rout
 - [ ] S12 — statement line items equal `groupStatement()`; payments amount > 0, method enum; balance updates live after any workspace mutation.
 - [ ] S13 — passenger sees only own trip/group data (403 on any other id); restaurants list with access derived from packages; email change updates username.
 - [ ] S14 — results grouped by type; respects role (BOOKINGS_ONLY never sees admin entities).
+
+*Ticked S2, S3, S4, S5 and S7 (2026-12-06): automated acceptance tests plus a headless-browser pass per role. The hallmark/unslop audit per screen is deferred to Q3 (the skills were not available to slice agents). Staff and portal themes moved to hallmark Refract and Loom the same day (DESIGN.md §System).*
 
 ## Phase 3 — Integration & polish
 - [ ] **Q1 E2E flows** (Playwright) — handoff workflows A–D on mock data. Owns `e2e/**`.

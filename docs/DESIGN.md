@@ -116,6 +116,11 @@ Applies to every screen. Two themes share one component library: **CARE Staff** 
 
 Light mode only for v1. The tokens still come in light/dark pairs, so dark mode can be added later without touching any page.
 
+**Theme update (user decision, 2026-12-06).** Both themes now take a hallmark theme at app scope: the theme lends palette, faces, radius and surfaces; layout, density and every pattern below stay as written. This supersedes the colour and type values in §Colour, §Type and the portal table further down (the status meanings still hold).
+- **CARE Staff = hallmark Refract (pool).** Sunlit paper `oklch(98.2% 0.006 95)`, deep pool-blue ink `oklch(23% 0.035 245)`, one water-blue accent `oklch(50% 0.12 234)` for the primary action, selection, focus and links. The sidebar sits on the pool's shade `oklch(95.2% 0.018 212)`. Funnel Display (400 for page titles, 500 for small heads) over Funnel Sans. Pill buttons, 12px wells, 22px panels, shadows tinted by the water. Refract's live caustic light is left out: in the console, motion is state only.
+- **CARE Portal = hallmark Loom (ecru).** Ecru paper `oklch(95.5% 0.014 85)` with sand steps, warm near-black ink, one deep indigo `oklch(34% 0.115 267)` as a fill or a line, never a wash. Libre Caslon Display for level-1 titles only (it breaks up under 32px) over Hanken Grotesk. Square corners, flat, no shadows; depth is a paper step.
+- Fonts load from Google Fonts in `client/index.html`. Values live in `client/src/ui/theme/careStaff.ts` and `carePortal.ts`.
+
 ### Staff console: direction
 - **Product:** the booking desk and fleet planner that cruise-line staff work in all day.
 - **Character:** exact, calm, ledger-like.

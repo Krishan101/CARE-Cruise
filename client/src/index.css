@@ -1,4 +1,4 @@
-/* Hallmark · checked: 2026-12-06 · shape: app screen · genre: modern-minimal · theme: CARE Staff + CARE Portal (Astryx neutral, by request) · built: the project */
+/* Hallmark · checked: 2026-12-06 · shape: app screen · genre: modern-minimal · theme: CARE Staff = Refract (pool), CARE Portal = Loom (ecru), at app scope · built: the project */
 /* Hallmark · waive 26b · every pressable control is an Astryx Button, Link, menu item or input · their pressed and disabled states come from the Astryx theme, not page CSS */
 /* Layer order must stay above every import, or the cascade inverts (see Astryx README "Next.js + Tailwind").
    Theme + font CSS are imported by src/astryx-themes.ts. */

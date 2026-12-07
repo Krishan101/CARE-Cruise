@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from 'react'
 import type { KeyboardEvent } from 'react'
 import { Button } from '@astryxdesign/core/Button'
 import { DateTimeInput } from '@astryxdesign/core/DateTimeInput'
+import { Icon } from '@astryxdesign/core/Icon'
 import type { ISODateTimeString } from '@astryxdesign/core/DateTimeInput'
 import { Link } from '@astryxdesign/core/Link'
 import { pixel } from '@astryxdesign/core/Table'
@@ -161,8 +162,8 @@ function Itinerary({ trip }: { trip: TripDetail }) {
             }
             return (
               <HStack gap={1} vAlign="center" onKeyDown={onKeyDown}>
-                <Button label="Move up" icon="arrowUp" isIconOnly size="sm" variant="ghost" tooltip="Move up (Alt+Up)" isDisabled={i === 0} onClick={() => move(i, -1)} />
-                <Button label="Move down" icon="arrowDown" isIconOnly size="sm" variant="ghost" tooltip="Move down (Alt+Down)" isDisabled={i === last} onClick={() => move(i, 1)} />
+                <Button label="Move up" icon={<Icon icon="arrowUp" size="sm" />} isIconOnly size="sm" variant="ghost" tooltip="Move up (Alt+Up)" isDisabled={i === 0} onClick={() => move(i, -1)} />
+                <Button label="Move down" icon={<Icon icon="arrowDown" size="sm" />} isIconOnly size="sm" variant="ghost" tooltip="Move down (Alt+Down)" isDisabled={i === last} onClick={() => move(i, 1)} />
                 {r.isNew && <Button label="Remove" size="sm" variant="ghost" onClick={() => remove(r.key)} />}
               </HStack>
             )
@@ -212,7 +213,7 @@ function Itinerary({ trip }: { trip: TripDetail }) {
         {canEdit && (
           <VStack gap={2}>
             <HStack>
-              <Button label="Add port call" icon="plus" onClick={add} />
+              <Button label="Add port call" onClick={add} />
             </HStack>
             {isDirty && blockReason && <RuleNotice kind="hard" message={blockReason} />}
             {nightsWarning && <RuleNotice kind="soft" message={nightsWarning} />}

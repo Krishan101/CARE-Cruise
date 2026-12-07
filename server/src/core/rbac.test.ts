@@ -95,10 +95,10 @@ describe('forced password reset gate', () => {
 describe('registry', () => {
   it('unimplemented endpoints answer 501 NOT_IMPLEMENTED', async () => {
     const admin = await login('admin', DEV_PASSWORDS.admin)
-    const res = await admin.get('/api/trips')
+    const res = await admin.get('/api/search?q=patel')
     expect(res.status).toBe(501)
     expect(res.body.error).toMatchObject({ code: 'NOT_IMPLEMENTED' })
-    expect(res.body.error.message).toContain('GET /api/trips')
+    expect(res.body.error.message).toContain('GET /api/search')
   })
 
   it('unknown /api routes answer 404 NOT_FOUND', async () => {
